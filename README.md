@@ -165,16 +165,7 @@ Console.WriteLine(result);
 ```json
 {
   "success": true,
-  "filesUploaded": 1,
-  "files": [
-    {
-      "fileName": "orden_compra.pdf",
-      "storagePath": "a1b2c3d4_orden_compra.pdf",
-      "downloadUrl": "https://...",
-      "size": 2048576,
-      "mimeType": "application/pdf"
-    }
-  ]
+  "filesUploaded": 1
 }
 ```
 
@@ -184,12 +175,6 @@ Console.WriteLine(result);
 |-------|------|-------------|
 | `success` | `boolean` | `true` si la carga fue exitosa |
 | `filesUploaded` | `number` | Cantidad de archivos cargados |
-| `files` | `array` | Detalle de cada archivo cargado |
-| `files[].fileName` | `string` | Nombre original del archivo |
-| `files[].storagePath` | `string` | Ruta interna del archivo en el sistema |
-| `files[].downloadUrl` | `string` | URL de descarga permanente (no expira) |
-| `files[].size` | `number` | Tamaño del archivo en bytes |
-| `files[].mimeType` | `string` | Tipo MIME del archivo |
 
 ### 400 - Bad Request
 
